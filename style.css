@@ -1,0 +1,390 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 80px;
+    background-color: #080702;
+    color: white;
+}
+
+button {
+    cursor: pointer;
+}
+
+.logo__img {
+    margin-right: 228px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.menu__link:hover {
+    color: hsl(0, 0%, 85%);
+}
+
+.menu__list {
+    text-transform: uppercase;
+    list-style: none;
+    display: flex;
+    gap: 31px;
+}
+
+.header__button {
+    border-style: none;
+    background-color: #29AAE3;
+    font-size: 20px;
+    width: 157px;
+    height: 47px;
+    border-radius: 26px;
+    color: white;
+    margin-left: 15.5px;
+}
+
+.hero__text {
+    font-size: 48px;
+}
+
+.hero__text-information {
+    font-size: 26px;
+}
+
+.hero__container {
+    height: 460px;
+    padding: 130px;
+    color: white;
+    background-image: url(/images/1\ 2.svg);
+}
+.hero__button {
+    color: white;
+    font-size: 20px;
+    border-style: none;
+    background-color: #54A757;
+    border-radius: 26px;
+    width: 289px;
+    height: 47px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.hero__button:hover {
+    background-color: hsl(122, 33%, 46%);
+}
+
+.hero__button:active {
+    background-color: #0062CC;
+}
+
+.possibilities__text {
+    text-align: center;
+    font-size: 36px;
+    margin-top: 100px;
+    color: #434449;
+}
+
+.container__card {
+    display: flex;
+    padding: 120px;
+    padding-top: 0;
+    gap: 12px;
+}
+
+.card__img {
+    position: relative;
+    right: 20px;
+}
+
+.card {
+    padding: 20px;
+    width: 310px;
+    height: 610px;
+    background-color: #F9F9F9;
+    border-radius: 20px;
+}
+.content {
+    color: #29AAE3;
+    margin: 0;
+    font-size: 22px;
+}
+
+.content__watch {
+    color: #434449;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.more__button {
+    color: white;
+    width: 164px;
+    height: 47px;
+    font-size: 20px;
+    border-style: none;
+    background-color: #54A757;
+    border-radius: 26px;
+    margin-top: 40px;
+}
+
+.more__button:hover {
+    background-color: #4FA152;
+}
+
+.more__button:active {
+    background-color: #0062CC;
+}
+
+.more__btn {
+    color: white;
+    width: 164px;
+    height: 47px;
+    font-size: 20px;
+    border-style: none;
+    background-color: #54A757;
+    border-radius: 26px;
+    margin-top: 100px;
+}
+
+.more__btn:hover {
+    background-color: #4FA152;
+}
+
+.more__btn:active {
+    background-color: #0062CC;
+}
+
+.more__btn-two {
+    color: white;
+    width: 164px;
+    height: 47px;
+    font-size: 20px;
+    border-style: none;
+    background-color: #54A757;
+    border-radius: 26px;
+    margin-top: 160px;
+}
+
+.more__btn-two:hover {
+    background-color: #4FA152;
+}
+
+.more__btn-two:active {
+    background-color: #0062CC;
+}
+
+.menu__options {
+    padding: 0;
+    padding-left: 20px;
+    line-height: 30px;
+}
+
+.menu__options-list {
+    list-style-image: url(/images/Ellipse\ 3.svg);
+    font-size: 16px;
+    color: #434449;
+}
+
+.section__computer {
+    padding: 120px;
+    padding-top: 40px;
+    gap: 300px;
+    background-color: #F5F6F6;
+}
+
+.computer__text-informations {
+    display: flex;
+    gap: 130px;
+}
+
+.computer__headline {
+    text-align: center;
+    color: #29AAE3;
+    font-size: 36px;
+    margin-top: 30px;
+}
+
+.computer__text {
+    width: 475px;
+    height: 125px;
+    font-size: 18px;
+}
+
+.computer__informations-container {
+    margin-top: 134px;
+}
+
+.computer__button {
+    width: 305px;
+    height: 47px;
+    border-radius: 26px;
+    font-size: 20px;
+    margin-top: 19.75px;
+    border-style: none;
+    background-color: #29AAE3;
+    color: white;
+}
+
+.computer__button:hover {
+    background-color: #269ACD;
+}
+
+.computer__button:active {
+    background-color: #9033F9;
+}
+
+.section__laptop {
+    padding: 110px;
+    padding-top: 40px;
+    gap: 300px;
+}
+
+.laptop__text-informations {
+    gap: 125.29px;
+    display: flex;
+}
+.laptop__headline {
+    text-align: center;
+    color: #9033F9;
+    font-size: 36px;
+    margin-top: 100px;
+}
+.laptop__text {
+    width: 425px;
+    height: 150px;
+    font-size: 18px;
+    margin-top: 82px;
+}
+
+.laptop__button {
+    width: 238px;
+    height: 47px;
+    border-radius: 26px;
+    font-size: 20px;
+    gap: 10px;
+    border-style: none;
+    background-color: #9033F9;
+    color: white;
+}
+
+.laptop__button:hover {
+    background-color: #842EE7;
+}
+
+.laptop__button:active {
+    background-color: #54A757;
+}
+
+.section__telephone {
+    padding: 150px;
+    padding-top: 40px;
+    gap: 300px;
+    background-color: #F5F6F6;
+}
+
+.telephone__text-informations {
+    display: flex;
+    gap: 267px;
+}
+
+.telephone__headline {
+    text-align: center;
+    color: #FF5966;
+    font-size: 36px;
+    margin-top: 30px;
+}
+
+.telephone__text {
+    width: 445px;
+    height: 150px;
+    font-size: 18px;
+}
+
+.telephone__informations-container {
+    margin-top: 133px;
+}
+
+.telephone__button {
+    width: 305px;
+    height: 47px;
+    border-radius: 26px;
+    font-size: 20px;
+    border-style: none;
+    background-color: #FF5966;
+    color: white;
+}
+
+.telephone__button:hover {
+    background-color: #EB5560;
+}
+
+.telephone__button:active {
+    background-color: #54A757;
+}
+
+.video__headline {
+    font-weight: 500;
+    font-size: 36px;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.shifton__video {
+    display: flex;
+    justify-content: center;
+}
+
+.questions__text {
+    margin-top: 100px;
+    margin-bottom: 60px;
+    text-align: center;
+    font-size: 26px;
+}
+
+.footer {
+    padding: 100px;
+    height: 200px;
+    padding-bottom: 83px;
+    padding-top: 55px;
+    background-color: #53A8DD;
+}
+
+.support {
+    color: #29AAE3;
+}
+
+.icons {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 100px;
+}
+
+.questions__footer {
+    display: flex;
+    justify-content: center;
+    gap: 36px;
+    font-size: 20px;
+    border-style: solid;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-color: #C4C4C4;
+    padding: 24px;
+}
+
+.download {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 22px;
+}
+
+.rights__text {
+    text-align: center;
+    font-size: 20px;
+    color: white;
+}
